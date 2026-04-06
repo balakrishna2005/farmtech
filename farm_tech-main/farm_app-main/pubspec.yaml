@@ -1,0 +1,136 @@
+name: farm_app
+description: "FarmTech - Enhancing Smallholder Farmer Access to Modern Agricultural Techniques and Market Information"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.1 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ✅ Firebase packages
+  firebase_core: ^2.30.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.17.0
+  firebase_storage: ^11.7.7
+
+  # ✅ UI and utility packages
+  cupertino_icons: ^1.0.8
+  fl_chart: ^1.0.0
+  flutter_svg: ^2.0.7
+  flutter_staggered_grid_view: ^0.7.0
+  shimmer: ^3.0.0
+  url_launcher: ^6.2.1
+  shared_preferences: ^2.2.2
+  provider: ^6.0.5
+  http: ^1.1.0
+  cached_network_image: ^3.3.0
+  google_fonts: ^6.1.0
+  smooth_page_indicator: ^1.1.0
+  flutter_animate: ^4.1.1
+  connectivity_plus: ^6.1.4
+  image_picker: ^1.0.4
+
+  # ✅ Weather & Location packages
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  permission_handler: ^11.0.1
+  flutter_dotenv: ^5.2.1
+
+  # ✅ Localization support
+  flutter_localizations:
+    sdk: flutter
+  intl: 0.20.2
+  weather_icons: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_native_splash: ^2.3.7
+  flutter_gen: ^5.3.2
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    # Main app images
+    - assets/images/farm_banner.jpg
+    - assets/images/farm_tech_logo.jpeg
+    - assets/images/home_page.jpg
+    - assets/images/profile.avif
+    
+    # Crop images
+    - assets/images/crops/wheat.jpg
+    - assets/images/crops/ragi.webp
+    - assets/images/crops/barley.jpg
+    - assets/images/crops/safflower.jpg
+    - assets/images/crops/jowar.jpg
+    - assets/images/crops/mirch.avif
+    - assets/images/crops/groundnut.webp
+    - assets/images/crops/jute.jpg
+    - assets/images/crops/chickpeas.png
+    - assets/images/crops/musterd.jpg
+    - assets/images/crops/rice.jpg
+    - assets/images/crops/maize.webp
+    - assets/images/crops/cotton.webp
+    - assets/images/crops/tomato.webp
+    - assets/images/crops/onion.jpeg
+    - assets/images/crops/soybean.webp
+    - assets/images/crops/bajra.png
+    - assets/images/crops/potato.jpg
+    - assets/images/crops/sugarcane.webp
+    - assets/images/crops/watermelon.webp
+    - assets/images/crops/tea.avif
+    - assets/images/crops/sunflower.jpg
+    - assets/images/crops/fodder_mazie.jpg
+    - assets/images/crops/lettuce.jpg
+    - assets/images/crops/pepper.webp
+    - assets/images/crops/carrot.webp
+    - assets/images/crops/spinach.jpg
+
+    # Feature images
+    - assets/images/compost.webp
+    - assets/.env
+    - assets/images/harvesting.jpg
+    - assets/images/irrigation.jpg
+    - assets/images/pest_control.jpg
+    - assets/images/soil_test.jpg
+    - assets/images/data_visualization.jpg
+    - assets/images/govt_schemes.webp
+    - assets/images/market_prices.avif
+    - assets/images/agricultural_tech.webp
+
+# ✅ Flutter Gen Configuration
+flutter_gen:
+  output: lib/gen/
+  line_length: 80
+  integrations:
+    flutter_svg: true
+    flare_flutter: true
+    rive: true
+    lottie: true
+
+# ✅ Localization Configuration
+flutter_intl:
+  enabled: true
+  class_name: S
+  main_locale: en
+  arb_dir: lib/l10n
+  output_dir: lib/generated/l10n
+
+# ✅ Native Splash Configuration
+flutter_native_splash:
+  color: "#2E7D32"
+  image: assets/images/farm_tech_logo.jpeg
+  color_dark: "#1B5E20"
+  image_dark: assets/images/farm_tech_logo.jpeg
+  android_12:
+    image: assets/images/farm_tech_logo.jpeg
+    color: "#2E7D32"
+    image_dark: assets/images/farm_tech_logo.jpeg
+    color_dark: "#1B5E20"

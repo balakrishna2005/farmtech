@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base href="$FLUTTER_BASE_HREF">
+
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="description" content="FarmTech - Enhancing Smallholder Farmer Access to Modern Agricultural Techniques and Market Information">
+
+    <!-- iOS meta tags & icons -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="FarmTech">
+    <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png"/>
+
+    <title>FarmTech</title>
+    <link rel="manifest" href="manifest.json">
+
+    <!-- ✅ Firebase Compat SDKs (RECOMMENDED for Flutter Web) -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+    <!-- ✅ Correct Firebase Configuration for farmtech-5175b -->
+    <script>
+      const firebaseConfig = {
+  apiKey: "AIzaSyCTLo_qWuwdWGhyeQj0TYAL-LxNKGJ5L6I",
+  authDomain: "farmtech3-b0998.firebaseapp.com",
+  projectId: "farmtech3-b0998",
+  storageBucket: "farmtech3-b0998.firebasestorage.app",
+  messagingSenderId: "661520447366",
+  appId: "1:661520447366:web:8be6782fd7ed1dbc6dde07"
+};
+
+      // ✅ Initialize Firebase
+      firebase.initializeApp(firebaseConfig);
+      
+    </script>
+  </head>
+
+  <body>
+    <!-- Flutter App Entry Point -->
+    <script src="flutter_bootstrap.js" async></script>
+  </body>
+</html>

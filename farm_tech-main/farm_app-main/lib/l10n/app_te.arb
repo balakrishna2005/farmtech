@@ -1,0 +1,367 @@
+{
+  "@@locale": "te",
+  "appName": "ఫార్మ్‌టెక్",
+  "@appName": {
+    "description": "The name of the application"
+  },
+  "welcome": "స్వాగతం",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "login": "లాగిన్",
+  "@login": {
+    "description": "Login button text"
+  },
+  "signup": "సైన్ అప్",
+  "@signup": {
+    "description": "Sign up button text"
+  },
+  "logout": "లాగౌట్",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  "email": "ఇమెయిల్",
+  "@email": {
+    "description": "Email field label"
+  },
+  "password": "పాస్‌వర్డ్",
+  "@password": {
+    "description": "Password field label"
+  },
+  "confirmPassword": "పాస్‌వర్డ్ నిర్ధారించండి",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  "firstName": "మొదటి పేరు",
+  "@firstName": {
+    "description": "First name field label"
+  },
+  "lastName": "చివరి పేరు",
+  "@lastName": {
+    "description": "Last name field label"
+  },
+  "phoneNumber": "ఫోన్ నంబర్",
+  "@phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "state": "రాష్ట్రం",
+  "@state": {
+    "description": "State field label"
+  },
+  "cropsGrown": "పండించే పంటలు",
+  "@cropsGrown": {
+    "description": "Crops grown field label"
+  },
+  "landSize": "భూమి పరిమాణం",
+  "@landSize": {
+    "description": "Land size field label"
+  },
+  "profile": "ప్రొఫైల్",
+  "@profile": {
+    "description": "Profile section title"
+  },
+  "settings": "సెట్టింగ్‌లు",
+  "@settings": {
+    "description": "Settings section title"
+  },
+  "notifications": "నోటిఫికేషన్‌లు",
+  "@notifications": {
+    "description": "Notifications section title"
+  },
+  "darkMode": "డార్క్ మోడ్",
+  "@darkMode": {
+    "description": "Dark mode setting"
+  },
+  "language": "భాష",
+  "@language": {
+    "description": "Language setting"
+  },
+  "help": "సహాయం & మద్దతు",
+  "@help": {
+    "description": "Help and support section"
+  },
+  "about": "గురించి",
+  "@about": {
+    "description": "About section"
+  },
+  "privacyPolicy": "గోప్యతా విధానం",
+  "@privacyPolicy": {
+    "description": "Privacy policy link"
+  },
+  "termsOfService": "సేవా నిబంధనలు",
+  "@termsOfService": {
+    "description": "Terms of service link"
+  },
+  "deleteAccount": "ఖాతా తొలగించండి",
+  "@deleteAccount": {
+    "description": "Delete account option"
+  },
+  "personalInformation": "వ్యక్తిగత సమాచారం",
+  "@personalInformation": {
+    "description": "Personal information section"
+  },
+  "farmStatistics": "వ్యవసాయ గణాంకాలు",
+  "@farmStatistics": {
+    "description": "Farm statistics section"
+  },
+  "pushNotifications": "పుష్ నోటిఫికేషన్‌లు",
+  "@pushNotifications": {
+    "description": "Push notifications setting"
+  },
+  "appearance": "రూపకల్పన",
+  "@appearance": {
+    "description": "Appearance section"
+  },
+  "support": "మద్దతు",
+  "@support": {
+    "description": "Support section"
+  },
+  "sendFeedback": "ఫీడ్‌బ్యాక్ పంపండి",
+  "@sendFeedback": {
+    "description": "Send feedback option"
+  },
+  "rateApp": "యాప్‌కు రేటింగ్ ఇవ్వండి",
+  "@rateApp": {
+    "description": "Rate app option"
+  },
+  "version": "వెర్షన్",
+  "@version": {
+    "description": "Version information"
+  },
+  "account": "ఖాతా",
+  "@account": {
+    "description": "Account section"
+  },
+  "deleteAccountConfirmation": "మీరు మీ ఖాతాను శాశ్వతంగా తొలగించాలని అనుకుంటున్నారా? ఈ చర్యను రద్దు చేయలేము.",
+  "@deleteAccountConfirmation": {
+    "description": "Account deletion confirmation message"
+  },
+  "logoutConfirmation": "మీరు లాగౌట్ అవ్వాలని అనుకుంటున్నారా?",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+  "cancel": "రద్దు",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "confirm": "నిర్ధారించండి",
+  "@confirm": {
+    "description": "Confirm button text"
+  },
+  "save": "సేవ్",
+  "@save": {
+    "description": "Save button text"
+  },
+  "edit": "సవరించండి",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  "loading": "లోడ్ అవుతోంది...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  "error": "లోపం",
+  "@error": {
+    "description": "Error message"
+  },
+  "success": "విజయం",
+  "@success": {
+    "description": "Success message"
+  },
+  "required": "అవసరం",
+  "@required": {
+    "description": "Required field indicator"
+  },
+  "invalidEmail": "చెల్లని ఇమెయిల్ చిరునామా",
+  "@invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  "invalidPhone": "చెల్లని ఫోన్ నంబర్",
+  "@invalidPhone": {
+    "description": "Invalid phone number validation message"
+  },
+  "profileUpdated": "ప్రొఫైల్ విజయవంతంగా అప్‌డేట్ అయ్యింది!",
+  "@profileUpdated": {
+    "description": "Profile update success message"
+  },
+  "home": "హోమ్",
+  "@home": {
+    "description": "Home navigation tab"
+  },
+  "techniques": "టెక్నిక్‌లు",
+  "@techniques": {
+    "description": "Techniques section"
+  },
+  "soilTest": "మట్టి పరీక్ష",
+  "@soilTest": {
+    "description": "Soil test feature"
+  },
+  "cropRecommendations": "పంట సిఫార్సులు",
+  "@cropRecommendations": {
+    "description": "Crop recommendations feature"
+  },
+  "marketPrices": "మార్కెట్ ధరలు",
+  "@marketPrices": {
+    "description": "Market prices feature"
+  },
+  "governmentSchemes": "ప్రభుత్వ పథకాలు",
+  "@governmentSchemes": {
+    "description": "Government schemes feature"
+  },
+  "dataVisualizations": "డేటా దృశ్యాలు",
+  "@dataVisualizations": {
+    "description": "Data visualizations feature"
+  },
+  "experience": "అనుభవం",
+  "@experience": {
+    "description": "Experience field"
+  },
+  "mixed": "మిశ్రమ",
+  "@mixed": {
+    "description": "Mixed crop type"
+  },
+  "acres": "ఎకరాలు",
+  "@acres": {
+    "description": "Acres unit"
+  },
+  "years": "సంవత్సరాలు",
+  "@years": {
+    "description": "Years unit"
+  },
+  "smartAgriculture": "స్మార్ట్ వ్యవసాయం",
+  "@smartAgriculture": {
+    "description": "Smart agriculture title"
+  },
+  "modernFarmers": "ఆధునిక రైతుల కోసం",
+  "@modernFarmers": {
+    "description": "Modern farmers title"
+  },
+  "comprehensiveAgricultural": "సమగ్ర వ్యవసాయ పరిష్కారాలు",
+  "@comprehensiveAgricultural": {
+    "description": "Comprehensive agricultural solutions title"
+  },
+  "weatherForecast": "వాతావరణ సూచనలు",
+  "@weatherForecast": {
+    "description": "Weather forecast feature"
+  },
+  "developedWithLove": "రైతుల కోసం ❤️తో అభివృద్ధి చేయబడింది",
+  "@developedWithLove": {
+    "description": "App tagline"
+  },
+  "pageNotFound": "పేజీ దొరకలేదు",
+  "@pageNotFound": {
+    "description": "404 error page title"
+  },
+  "pageNotFoundDescription": "మీరు వెతుకుతున్న పేజీ లేదు.",
+  "@pageNotFoundDescription": {
+    "description": "404 error page description"
+  },
+  "goToHome": "హోమ్‌కు వెళ్లండి",
+  "@goToHome": {
+    "description": "Go to home button text"
+  },
+  "usesDarkTheme": "డార్క్ థీమ్ ఉపయోగించండి",
+  "@usesDarkTheme": {
+    "description": "Dark theme setting description"
+  },
+  "receiveNotifications": "వాతావరణం, ధరలు మరియు చిట్కాల గురించి నోటిఫికేషన్‌లు అందుకోండి",
+  "@receiveNotifications": {
+    "description": "Notifications setting description"
+  },
+  "getHelpAndSupport": "సహాయం మరియు మద్దతు పొందండి",
+  "@getHelpAndSupport": {
+    "description": "Help and support description"
+  },
+  "shareThoughts": "మీ ఆలోచనలు మరియు సూచనలను పంచుకోండి",
+  "@shareThoughts": {
+    "description": "Feedback description"
+  },
+  "rateOnAppStore": "యాప్ స్టోర్‌లో ఫార్మ్‌టెక్‌కు రేటింగ్ ఇవ్వండి",
+  "@rateOnAppStore": {
+    "description": "Rate app description"
+  },
+  "readPrivacyPolicy": "మా గోప్యతా విధానాన్ని చదవండి",
+  "@readPrivacyPolicy": {
+    "description": "Privacy policy description"
+  },
+  "readTermsOfService": "మా సేవా నిబంధనలను చదవండి",
+  "@readTermsOfService": {
+    "description": "Terms of service description"
+  },
+  "permanentlyDelete": "మీ ఖాతాను శాశ్వతంగా తొలగించండి",
+  "@permanentlyDelete": {
+    "description": "Delete account description"
+  },
+  "sureToLogout": "మీరు లాగౌట్ అవ్వాలని అనుకుంటున్నారా?",
+  "@sureToLogout": {
+    "description": "Logout confirmation"
+  },
+  "sureToDelete": "మీరు మీ ఖాతాను శాశ్వతంగా తొలగించాలని అనుకుంటున్నారా?",
+  "@sureToDelete": {
+    "description": "Delete account confirmation"
+  },
+  "deletingAccount": "ఖాతా తొలగించబడుతోంది...",
+  "@deletingAccount": {
+    "description": "Account deletion in progress message"
+  },
+  "errorDeletingAccount": "ఖాతా తొలగించడంలో లోపం",
+  "@errorDeletingAccount": {
+    "description": "Account deletion error message"
+  },
+  "errorLoggingOut": "లాగౌట్ చేయడంలో లోపం",
+  "@errorLoggingOut": {
+    "description": "Logout error message"
+  },
+  "errorLoadingProfile": "ప్రొఫైల్ లోడ్ చేయడంలో లోపం",
+  "@errorLoadingProfile": {
+    "description": "Profile loading error message"
+  },
+  "errorUpdatingProfile": "ప్రొఫైల్ అప్‌డేట్ చేయడంలో లోపం",
+  "@errorUpdatingProfile": {
+    "description": "Profile update error message"
+  },
+  "close": "మూసివేయండి",
+  "@close": {
+    "description": "Close button text"
+  },
+  "landSizeAcres": "భూమి పరిమాణం (ఎకరాలు)",
+  "@landSizeAcres": {
+    "description": "Land size with acres unit"
+  },
+  "profileLoadError": "ప్రొఫైల్ లోడ్ చేయడంలో విఫలమైంది",
+  "@profileLoadError": {
+    "description": "Profile load failure message"
+  },
+  "profileUpdateError": "ప్రొఫైల్ అప్‌డేట్ చేయడంలో విఫలమైంది",
+  "@profileUpdateError": {
+    "description": "Profile update failure message"
+  },
+  "logoutError": "లాగౌట్ చేయడంలో విఫలమైంది",
+  "@logoutError": {
+    "description": "Logout failure message"
+  },
+  "deleteAccountError": "ఖాతా తొలగించడంలో విఫలమైంది",
+  "@deleteAccountError": {
+    "description": "Account deletion failure message"
+  },
+  "validationRequired": "ఈ ఫీల్డ్ అవసరం",
+  "@validationRequired": {
+    "description": "Required field validation message"
+  },
+  "validationEmail": "దయచేసి చెల్లుబాటు అయ్యే ఇమెయిల్ చిరునామాను నమోదు చేయండి",
+  "@validationEmail": {
+    "description": "Email validation message"
+  },
+  "validationPhone": "దయచేసి చెల్లుబాటు అయ్యే 10-అంకెల ఫోన్ నంబర్‌ను నమోదు చేయండి",
+  "@validationPhone": {
+    "description": "Phone number validation message"
+  },
+  "english": "ఇంగ్లీష్",
+  "@english": {
+    "description": "English language option"
+  },
+  "telugu": "తెలుగు",
+  "@telugu": {
+    "description": "Telugu language option"
+  }
+}

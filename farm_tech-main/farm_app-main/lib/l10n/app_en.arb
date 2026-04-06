@@ -1,0 +1,367 @@
+{
+  "@@locale": "en",
+  "appName": "FarmTech",
+  "@appName": {
+    "description": "The name of the application"
+  },
+  "welcome": "Welcome",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login button text"
+  },
+  "signup": "Sign Up",
+  "@signup": {
+    "description": "Sign up button text"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  "firstName": "First Name",
+  "@firstName": {
+    "description": "First name field label"
+  },
+  "lastName": "Last Name",
+  "@lastName": {
+    "description": "Last name field label"
+  },
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "state": "State",
+  "@state": {
+    "description": "State field label"
+  },
+  "cropsGrown": "Crops Grown",
+  "@cropsGrown": {
+    "description": "Crops grown field label"
+  },
+  "landSize": "Land Size",
+  "@landSize": {
+    "description": "Land size field label"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile section title"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings section title"
+  },
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications section title"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode setting"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting"
+  },
+  "help": "Help & Support",
+  "@help": {
+    "description": "Help and support section"
+  },
+  "about": "About",
+  "@about": {
+    "description": "About section"
+  },
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy link"
+  },
+  "termsOfService": "Terms of Service",
+  "@termsOfService": {
+    "description": "Terms of service link"
+  },
+  "deleteAccount": "Delete Account",
+  "@deleteAccount": {
+    "description": "Delete account option"
+  },
+  "personalInformation": "Personal Information",
+  "@personalInformation": {
+    "description": "Personal information section"
+  },
+  "farmStatistics": "Farm Statistics",
+  "@farmStatistics": {
+    "description": "Farm statistics section"
+  },
+  "pushNotifications": "Push Notifications",
+  "@pushNotifications": {
+    "description": "Push notifications setting"
+  },
+  "appearance": "Appearance",
+  "@appearance": {
+    "description": "Appearance section"
+  },
+  "support": "Support",
+  "@support": {
+    "description": "Support section"
+  },
+  "sendFeedback": "Send Feedback",
+  "@sendFeedback": {
+    "description": "Send feedback option"
+  },
+  "rateApp": "Rate App",
+  "@rateApp": {
+    "description": "Rate app option"
+  },
+  "version": "Version",
+  "@version": {
+    "description": "Version information"
+  },
+  "account": "Account",
+  "@account": {
+    "description": "Account section"
+  },
+  "deleteAccountConfirmation": "Are you sure you want to permanently delete your account? This action cannot be undone.",
+  "@deleteAccountConfirmation": {
+    "description": "Account deletion confirmation message"
+  },
+  "logoutConfirmation": "Are you sure you want to logout?",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirm button text"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Error message"
+  },
+  "success": "Success",
+  "@success": {
+    "description": "Success message"
+  },
+  "required": "Required",
+  "@required": {
+    "description": "Required field indicator"
+  },
+  "invalidEmail": "Invalid email address",
+  "@invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  "invalidPhone": "Invalid phone number",
+  "@invalidPhone": {
+    "description": "Invalid phone number validation message"
+  },
+  "profileUpdated": "Profile updated successfully!",
+  "@profileUpdated": {
+    "description": "Profile update success message"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home navigation tab"
+  },
+  "techniques": "Techniques",
+  "@techniques": {
+    "description": "Techniques section"
+  },
+  "soilTest": "Soil Test",
+  "@soilTest": {
+    "description": "Soil test feature"
+  },
+  "cropRecommendations": "Crop Recommendations",
+  "@cropRecommendations": {
+    "description": "Crop recommendations feature"
+  },
+  "marketPrices": "Market Prices",
+  "@marketPrices": {
+    "description": "Market prices feature"
+  },
+  "governmentSchemes": "Government Schemes",
+  "@governmentSchemes": {
+    "description": "Government schemes feature"
+  },
+  "dataVisualizations": "Data Visualizations",
+  "@dataVisualizations": {
+    "description": "Data visualizations feature"
+  },
+  "experience": "Experience",
+  "@experience": {
+    "description": "Experience field"
+  },
+  "mixed": "Mixed",
+  "@mixed": {
+    "description": "Mixed crop type"
+  },
+  "acres": "acres",
+  "@acres": {
+    "description": "Acres unit"
+  },
+  "years": "years",
+  "@years": {
+    "description": "Years unit"
+  },
+  "smartAgriculture": "Smart Agriculture",
+  "@smartAgriculture": {
+    "description": "Smart agriculture title"
+  },
+  "modernFarmers": "Modern Farmers",
+  "@modernFarmers": {
+    "description": "Modern farmers title"
+  },
+  "comprehensiveAgricultural": "Comprehensive Agricultural Solutions",
+  "@comprehensiveAgricultural": {
+    "description": "Comprehensive agricultural solutions title"
+  },
+  "weatherForecast": "Weather Forecast",
+  "@weatherForecast": {
+    "description": "Weather forecast feature"
+  },
+  "developedWithLove": "Developed with ❤️ for farmers",
+  "@developedWithLove": {
+    "description": "App tagline"
+  },
+  "pageNotFound": "Page Not Found",
+  "@pageNotFound": {
+    "description": "404 error page title"
+  },
+  "pageNotFoundDescription": "The page you are looking for does not exist.",
+  "@pageNotFoundDescription": {
+    "description": "404 error page description"
+  },
+  "goToHome": "Go to Home",
+  "@goToHome": {
+    "description": "Go to home button text"
+  },
+  "usesDarkTheme": "Use dark theme",
+  "@usesDarkTheme": {
+    "description": "Dark theme setting description"
+  },
+  "receiveNotifications": "Receive notifications about weather, prices, and tips",
+  "@receiveNotifications": {
+    "description": "Notifications setting description"
+  },
+  "getHelpAndSupport": "Get help and support",
+  "@getHelpAndSupport": {
+    "description": "Help and support description"
+  },
+  "shareThoughts": "Share your thoughts and suggestions",
+  "@shareThoughts": {
+    "description": "Feedback description"
+  },
+  "rateOnAppStore": "Rate FarmTech on the app store",
+  "@rateOnAppStore": {
+    "description": "Rate app description"
+  },
+  "readPrivacyPolicy": "Read our privacy policy",
+  "@readPrivacyPolicy": {
+    "description": "Privacy policy description"
+  },
+  "readTermsOfService": "Read our terms of service",
+  "@readTermsOfService": {
+    "description": "Terms of service description"
+  },
+  "permanentlyDelete": "Permanently delete your account",
+  "@permanentlyDelete": {
+    "description": "Delete account description"
+  },
+  "sureToLogout": "Are you sure you want to logout?",
+  "@sureToLogout": {
+    "description": "Logout confirmation"
+  },
+  "sureToDelete": "Are you sure you want to permanently delete your account?",
+  "@sureToDelete": {
+    "description": "Delete account confirmation"
+  },
+  "deletingAccount": "Deleting account...",
+  "@deletingAccount": {
+    "description": "Account deletion in progress message"
+  },
+  "errorDeletingAccount": "Error deleting account",
+  "@errorDeletingAccount": {
+    "description": "Account deletion error message"
+  },
+  "errorLoggingOut": "Error logging out",
+  "@errorLoggingOut": {
+    "description": "Logout error message"
+  },
+  "errorLoadingProfile": "Error loading profile",
+  "@errorLoadingProfile": {
+    "description": "Profile loading error message"
+  },
+  "errorUpdatingProfile": "Error updating profile",
+  "@errorUpdatingProfile": {
+    "description": "Profile update error message"
+  },
+  "close": "Close",
+  "@close": {
+    "description": "Close button text"
+  },
+  "landSizeAcres": "Land Size (acres)",
+  "@landSizeAcres": {
+    "description": "Land size with acres unit"
+  },
+  "profileLoadError": "Failed to load profile",
+  "@profileLoadError": {
+    "description": "Profile load failure message"
+  },
+  "profileUpdateError": "Failed to update profile",
+  "@profileUpdateError": {
+    "description": "Profile update failure message"
+  },
+  "logoutError": "Failed to logout",
+  "@logoutError": {
+    "description": "Logout failure message"
+  },
+  "deleteAccountError": "Failed to delete account",
+  "@deleteAccountError": {
+    "description": "Account deletion failure message"
+  },
+  "validationRequired": "This field is required",
+  "@validationRequired": {
+    "description": "Required field validation message"
+  },
+  "validationEmail": "Please enter a valid email address",
+  "@validationEmail": {
+    "description": "Email validation message"
+  },
+  "validationPhone": "Please enter a valid 10-digit phone number",
+  "@validationPhone": {
+    "description": "Phone number validation message"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language option"
+  },
+  "telugu": "Telugu",
+  "@telugu": {
+    "description": "Telugu language option"
+  }
+}
